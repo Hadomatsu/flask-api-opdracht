@@ -1,0 +1,122 @@
+{
+  "instruments": [
+    {
+      "id": 1,
+      "name": "Fender Stratocaster",
+      "type_id": 1,
+      "manufacturer": "Fender",
+      "year_made": 1979,
+      "price_estimate": 2200,
+      "description": "Elektrische gitaar, bekend om zijn helderheid en veelzijdigheid.",
+      "category": "Elektrisch"
+    },
+    {
+      "id": 2,
+      "name": "Gibson Les Paul",
+      "type_id": 1,
+      "manufacturer": "Gibson",
+      "year_made": 2015,
+      "price_estimate": 2800,
+      "description": "Warm klinkende elektrische gitaar met sustain.",
+      "category": "Elektrisch"
+    },
+    {
+      "id": 3,
+      "name": "Yamaha U3",
+      "type_id": 2,
+      "manufacturer": "Yamaha",
+      "year_made": 2002,
+      "price_estimate": 15000,
+      "description": "Rechtopvleugel (upright piano) met rijke toon en duurzaamheid.",
+      "category": "Akoestisch"
+    },
+    {
+      "id": 4,
+      "name": "Steinway Model D",
+      "type_id": 3,
+      "manufacturer": "Steinway & Sons",
+      "year_made": 1998,
+      "price_estimate": 150000,
+      "description": "Concertvleugel van topkwaliteit, veel gebruikt door professionele pianisten.",
+      "category": "Akoestisch"
+    },
+    {
+      "id": 5,
+      "name": "Selmer Mark VI",
+      "type_id": 4,
+      "manufacturer": "Selmer",
+      "year_made": 1957,
+      "price_estimate": 35000,
+      "description": "Legendarische tenorsaxofoon met warme jazzklank.",
+      "category": "Houtblazers"
+    },
+    {
+      "id": 6,
+      "name": "Yamaha YFL-222",
+      "type_id": 5,
+      "manufacturer": "Yamaha",
+      "year_made": 2012,
+      "price_estimate": 700,
+      "description": "Instapblokfluit (fluit) die robuust en geschikt is voor studenten.",
+      "category": "Houtblazers"
+    },
+    {
+      "id": 7,
+      "name": "Martin D-28",
+      "type_id": 6,
+      "manufacturer": "C. F. Martin & Co.",
+      "year_made": 2010,
+      "price_estimate": 3200,
+      "description": "Akoestische dreadnought gitaar met krachtige projectie.",
+      "category": "Akoestisch"
+    },
+    {
+      "id": 8,
+      "name": "Korg Kronos",
+      "type_id": 7,
+      "manufacturer": "Korg",
+      "year_made": 2020,
+      "price_estimate": 3500,
+      "description": "Workstation keyboard met uitgebreide sample- en synth-mogelijkheden.",
+      "category": "Elektronisch"
+    },
+    {
+      "id": 9,
+      "name": "Roland TR-808",
+      "type_id": 8,
+      "manufacturer": "Roland",
+      "year_made": 1981,
+      "price_estimate": 20000,
+      "description": "Iconische drumcomputer, enorm invloedrijk in elektronische muziek.",
+      "category": "Elektronisch"
+    },
+    {
+      "id": 10,
+      "name": "Djembe West African",
+      "type_id": 9,
+      "manufacturer": "Traditioneel",
+      "year_made": 2018,
+      "price_estimate": 150,
+      "description": "Handtrommel uit West-Afrika, gebruikt voor ritme en ceremonieën.",
+      "category": "Slagwerk"
+    }
+  ],
+  "types": [
+    { "id": 1, "name": "Elektrische gitaar" },
+    { "id": 2, "name": "Upright piano" },
+    { "id": 3, "name": "Vleugel" },
+    { "id": 4, "name": "Saxofoon" },
+    { "id": 5, "name": "Dwarsfluit" },
+    { "id": 6, "name": "Akoestische gitaar" },
+    { "id": 7, "name": "Keyboard / Workstation" },
+    { "id": 8, "name": "Drumcomputer" },
+    { "id": 9, "name": "Trommel" }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "name": "Eigen samenstelling",
+      "url": "https://github.com/<jouw-gebruikersnaam>/<jouw-repo>"
+    }
+  ]
+}

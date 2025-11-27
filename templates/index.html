@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Muziekinstrumenten</title>
+</head>
+<body>
+    <h1>Instrumenten</h1>
+
+    <ul>
+        {% for inst in instruments %}
+        <li>
+            <a href="/instrument/{{ inst.id }}">
+                {{ inst.name }}
+            </a>
+
+            — {{ types[inst.type_id] }}
+            — {{ inst.manufacturer }}
+            — €{{ inst.price_estimate }}
+        </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

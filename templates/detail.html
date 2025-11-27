@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ item.name }}</title>
+</head>
+<body>
+
+    <h1>{{ item.name }}</h1>
+
+    <p><strong>Type:</strong> {{ types[item.type_id] }}</p>
+    <p><strong>Fabrikant:</strong> {{ item.manufacturer }}</p>
+    <p><strong>Bouwjaar:</strong> {{ item.year_made }}</p>
+    <p><strong>Categorie:</strong> {{ item.category }}</p>
+
+    <p><strong>Beschrijving:</strong><br>
+        {{ item.description }}
+    </p>
+
+    <p><strong>Prijs (schatting):</strong> €{{ item.price_estimate }}</p>
+
+    <p><a href="/">Terug naar overzicht</a></p>
+
+</body>
+</html>
